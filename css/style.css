@@ -1013,6 +1013,34 @@ p {
   background-position: center;
 }
 
+.story-gallery {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.story-gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.story-gallery-item {
+  border-radius: 12px;
+  overflow: hidden;
+  aspect-ratio: 1;
+}
+
+.story-gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.story-gallery-item:hover img {
+  transform: scale(1.06);
+}
+
 .values-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
