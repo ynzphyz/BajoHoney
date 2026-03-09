@@ -54,7 +54,9 @@
 
     <!-- ===== PAGE HERO ===== -->
     <section class="page-hero" role="img" aria-label="Beautiful Labuan Bajo landscape">
-      <div class="hero-bg" style="background-image: url('assets/images/labuan-bajo-3.jpg');"></div>
+      <div class="hero-bg">
+        <img src="assets/images/labuan-bajo-3.jpg" alt="Beautiful Labuan Bajo landscape" loading="eager" decoding="async">
+      </div>
       <div class="container">
         <div class="hero-content fade-up">
           <div class="hero-divider" style="margin: 0 auto 24px;"></div>
@@ -63,128 +65,90 @@
         </div>
       </div>
 
-      <div class="hero-right-info">
-        <p>Based in the heart of Labuan Bajo, we're always happy to connect with fellow honey lovers, potential partners, and curious explorers.</p>
-      </div>
+      
     </section>
 
     <!-- ===== CONTACT SECTION ===== -->
     <section class="section section-cream" id="contact">
       <div class="container">
-        <div class="contact-grid">
-
-          <!-- Contact Info Cards -->
-          <div class="contact-info">
-            <article class="contact-card fade-up">
-              <div class="contact-card-icon" aria-hidden="true">📍</div>
+        <!-- Contact Info Cards -->
+        <div class="contact-cards-row">
+          <article class="contact-card fade-up">
+            <div class="contact-card-icon" aria-hidden="true">📍</div>
+            <div class="contact-card-body">
               <h2>Visit Us</h2>
-              <p>Jl. Gunung Soputan 1A No. 15<br>Pemecutan Klod, Denpasar Barat<br>80119, Bali</p>
-            </article>
+              <p>Jl. Gunung Soputan 1A No. 15, Pemecutan Klod, Denpasar Barat 80119, Bali</p>
+            </div>
+          </article>
 
-            <article class="contact-card fade-up">
-              <div class="contact-card-icon" aria-hidden="true">📧</div>
+          <article class="contact-card fade-up">
+            <div class="contact-card-icon" aria-hidden="true">📧</div>
+            <div class="contact-card-body">
               <h2>Email Us</h2>
               <p><a href="mailto:balisehatpro@gmail.com">balisehatpro@gmail.com</a></p>
-            </article>
+            </div>
+          </article>
 
-            <article class="contact-card fade-up">
-              <div class="contact-card-icon" aria-hidden="true">📱</div>
+          <article class="contact-card fade-up">
+            <div class="contact-card-icon" aria-hidden="true">📱</div>
+            <div class="contact-card-body">
               <h2>Call Us</h2>
               <p><a href="tel:+6282244806234">+62 822 4480 6234</a></p>
-              <p>Mon - Sat, 9:00 AM - 5:00 PM WITA</p>
-            </article>
+              <p>Mon – Sat, 9:00 AM – 5:00 PM WITA</p>
+            </div>
+          </article>
 
-            <article class="contact-card fade-up">
-              <div class="contact-card-icon" aria-hidden="true">💬</div>
+          <article class="contact-card fade-up">
+            <div class="contact-card-icon" aria-hidden="true">💬</div>
+            <div class="contact-card-body">
               <h2>Follow Us</h2>
               <p>Instagram: <a href="#" target="_blank" rel="noopener noreferrer">@bajohoney</a></p>
               <p>Facebook: <a href="#" target="_blank" rel="noopener noreferrer">Bajo Honey</a></p>
-            </article>
-          </div>
+            </div>
+          </article>
+        </div>
 
-          <!-- Contact Form -->
-          <div class="contact-form-wrapper fade-up">
-            <h2>Send Us a Message</h2>
-            <p>Fill out the form below and we'll get back to you within 24 hours.</p>
-
-            <form id="contactForm" novalidate>
-              <div class="form-group">
-                <label for="name">Full Name <span aria-hidden="true">*</span></label>
-                <input
-                  type="text"
-                  id="name"
-                  name="name"
-                  autocomplete="name"
-                  required
-                  aria-required="true"
-                  aria-invalid="false"
-                  aria-describedby="name-error"
-                  placeholder="Your full name"
-                >
-                <span id="name-error" class="error-msg" role="alert" hidden>Please enter your name.</span>
-              </div>
-
-              <div class="form-group">
-                <label for="email">Email Address <span aria-hidden="true">*</span></label>
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  autocomplete="email"
-                  required
-                  aria-required="true"
-                  aria-invalid="false"
-                  aria-describedby="email-error"
-                  placeholder="your@email.com"
-                >
-                <span id="email-error" class="error-msg" role="alert" hidden>Please enter a valid email address.</span>
-              </div>
-
-              <div class="form-group">
-                <label for="subject">Subject</label>
-                <select id="subject" name="subject">
-                  <option value="">Select a topic</option>
-                  <option value="order">Product Order</option>
-                  <option value="partnership">Business Partnership</option>
-                  <option value="wholesale">Wholesale Inquiry</option>
-                  <option value="general">General Question</option>
-                  <option value="other">Other</option>
-                </select>
-              </div>
-
-              <div class="form-group">
-                <label for="message">Message <span aria-hidden="true">*</span></label>
-                <textarea
-                  id="message"
-                  name="message"
-                  rows="5"
-                  required
-                  aria-required="true"
-                  aria-invalid="false"
-                  aria-describedby="message-error"
-                  placeholder="Tell us how we can help..."
-                ></textarea>
-                <span id="message-error" class="error-msg" role="alert" hidden>Please enter your message.</span>
-              </div>
-
-              <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
-            </form>
-
-            <div class="business-inquiries" style="margin-top: 30px; padding-top: 20px; border-top: 1px solid rgba(0,0,0,0.1);">
-              <p style="font-size: 0.9rem; opacity: 0.7;"><span aria-hidden="true">🏢</span> For business inquiries and wholesale orders, please email <a href="mailto:business@bajohoney.com">business@bajohoney.com</a></p>
+        <!-- Labuan Bajo Destination Gallery -->
+        <div class="contact-bento fade-up">
+          <div class="contact-bento-item">
+            <img src="assets/images/discover-sailing.jpg" alt="Traditional wooden boat sailing through the crystal waters of Labuan Bajo" loading="lazy" decoding="async">
+            <div class="contact-gallery-caption">
+              <h3>Sailing Bajo</h3>
+              <p>Cruise the turquoise waters</p>
             </div>
           </div>
-
+          <div class="contact-bento-item">
+            <img src="assets/images/discover-komodo.jpg" alt="Komodo dragon in its natural habitat on Komodo Island" loading="lazy" decoding="async">
+            <div class="contact-gallery-caption">
+              <h3>Komodo Island</h3>
+              <p>Meet the ancient dragons</p>
+            </div>
+          </div>
+          <div class="contact-bento-item">
+            <img src="assets/images/discover-padar.jpg" alt="Stunning panoramic view from the top of Padar Island" loading="lazy" decoding="async">
+            <div class="contact-gallery-caption">
+              <h3>Padar Island</h3>
+              <p>Iconic tri-colored beaches</p>
+            </div>
+          </div>
+          <div class="contact-bento-item">
+            <img src="assets/images/discover-kelor.jpg" alt="Beautiful Kelor Island with white sandy beach and clear water" loading="lazy" decoding="async">
+            <div class="contact-gallery-caption">
+              <h3>Kelor Island</h3>
+              <p>Paradise beach getaway</p>
+            </div>
+          </div>
         </div>
+
       </div>
     </section>
 
     <!-- ===== VISIT LABUAN BAJO ===== -->
-    <section class="section" id="visit">
+    <section class="section section-cream" id="visit">
       <div class="container">
         <div class="story-grid">
           <div class="story-image fade-up">
-            <div class="story-image-bg" style="background-image: url('assets/images/labuan-bajo-1.jpg');" role="img" aria-label="Aerial view of Labuan Bajo harbor and town"></div>
+            <img src="assets/images/discover-sailing.jpg" alt="Traditional sailing boat cruising the turquoise waters of Labuan Bajo" loading="lazy" decoding="async">
           </div>
           <div class="fade-up">
             <span class="section-label">Come Visit</span>
@@ -200,7 +164,9 @@
 
     <!-- ===== FINAL CTA ===== -->
     <section class="final-cta" id="cta" role="img" aria-label="Golden sunset over Indonesian waters">
-      <div class="hero-bg" style="background-image: url('assets/images/heic-5.jpg');"></div>
+      <div class="hero-bg">
+        <img src="assets/images/heic-5.jpg" alt="Golden sunset over Indonesian waters" loading="lazy" decoding="async">
+      </div>
       <div class="container">
         <div class="final-cta-content fade-up">
           <span class="section-label">Ready to Order?</span>
@@ -282,6 +248,115 @@
       </div>
     </div>
   </footer>
+
+  <!-- ===== FLOATING WHATSAPP BUTTON ===== -->
+  <style>
+    .whatsapp-float {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      gap: 0;
+    }
+
+    .whatsapp-float__tooltip {
+      background: var(--dark, #1A1A1A);
+      color: var(--warm-cream, #FFF8EC);
+      font-family: var(--font-body, 'Lato', sans-serif);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 8px;
+      white-space: nowrap;
+      opacity: 0;
+      transform: translateX(12px);
+      transition: opacity 0.3s ease, transform 0.3s ease;
+      pointer-events: none;
+      margin-right: 12px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+    }
+
+    .whatsapp-float:hover .whatsapp-float__tooltip {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .whatsapp-float__btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--honey-gold, #D4A030), var(--honey-gold-dark, #B8891E));
+      color: var(--white, #FFFFFF);
+      box-shadow: 0 4px 20px rgba(212, 160, 48, 0.45), 0 0 0 0 rgba(212, 160, 48, 0.4);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      animation: whatsapp-pulse 2.5s infinite;
+      flex-shrink: 0;
+    }
+
+    .whatsapp-float__btn:hover {
+      transform: scale(1.12);
+      box-shadow: 0 6px 28px rgba(212, 160, 48, 0.6);
+      animation: none;
+    }
+
+    .whatsapp-float__btn:active {
+      transform: scale(1.04);
+    }
+
+    .whatsapp-float__btn svg {
+      width: 28px;
+      height: 28px;
+      fill: var(--white, #FFFFFF);
+      flex-shrink: 0;
+    }
+
+    @keyframes whatsapp-pulse {
+      0% {
+        box-shadow: 0 4px 20px rgba(212, 160, 48, 0.45), 0 0 0 0 rgba(212, 160, 48, 0.4);
+      }
+      70% {
+        box-shadow: 0 4px 20px rgba(212, 160, 48, 0.45), 0 0 0 14px rgba(212, 160, 48, 0);
+      }
+      100% {
+        box-shadow: 0 4px 20px rgba(212, 160, 48, 0.45), 0 0 0 0 rgba(212, 160, 48, 0);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .whatsapp-float {
+        bottom: 20px;
+        right: 20px;
+      }
+
+      .whatsapp-float__btn {
+        width: 52px;
+        height: 52px;
+      }
+
+      .whatsapp-float__btn svg {
+        width: 24px;
+        height: 24px;
+      }
+
+      .whatsapp-float__tooltip {
+        display: none;
+      }
+    }
+  </style>
+
+  <div class="whatsapp-float">
+    <span class="whatsapp-float__tooltip">Chat with us</span>
+    <a href="https://wa.link/q7zdhz" target="_blank" rel="noopener noreferrer" class="whatsapp-float__btn" aria-label="Chat with us on WhatsApp">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+      </svg>
+    </a>
+  </div>
 
   <script src="js/main.js" defer></script>
 </body>
