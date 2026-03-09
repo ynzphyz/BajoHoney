@@ -788,21 +788,30 @@ p {
 .discover-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
+  grid-template-rows: auto;
+  gap: 20px;
   margin-top: 50px;
 }
 
 .discover-card {
   position: relative;
-  border-radius: 12px;
+  border-radius: 16px;
   overflow: hidden;
-  height: 350px;
+  height: 320px;
   cursor: pointer;
 }
 
-.discover-card:nth-child(1) {
+.discover-card.discover-wide {
   grid-column: span 2;
-  height: 400px;
+}
+
+.discover-card.discover-tall {
+  grid-row: span 2;
+  height: 100%;
+}
+
+.discover-card.discover-tall .discover-card-bg {
+  height: 100%;
 }
 
 .discover-card-bg {
@@ -1514,12 +1523,19 @@ p {
   }
 
   .discover-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
   }
 
-  .discover-card,
-  .discover-card:nth-child(1) {
-    grid-column: span 1;
+  .discover-card {
+    height: 250px;
+  }
+
+  .discover-card.discover-wide {
+    grid-column: span 2;
+  }
+
+  .discover-card.discover-tall {
+    grid-row: span 1;
     height: 250px;
   }
 
@@ -1676,9 +1692,16 @@ p {
     gap: 16px;
   }
 
+  .discover-grid {
+    grid-template-columns: 1fr;
+  }
+
   .discover-card,
-  .discover-card:nth-child(1) {
-    height: 200px;
+  .discover-card.discover-wide,
+  .discover-card.discover-tall {
+    grid-column: span 1;
+    grid-row: span 1;
+    height: 220px;
   }
 
   .discover-card-content {
