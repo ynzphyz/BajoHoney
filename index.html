@@ -3,17 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Bajo Honey - Premium natural honey from Labuan Bajo. Pure, natural honey for everyday wellness.">
-  <title>Bajo Honey — Pure Natural Honey for Everyday Wellness</title>
-  
-  <!-- Google Fonts -->
+  <meta name="description" content="Bajo Honey — Premium natural honey from Labuan Bajo, Indonesia. 100% pure, smooth taste, elegant packaging. Shop 110g & 310g sizes. Explore Labuan Bajo tourism.">
+  <meta name="keywords" content="bajo honey, labuan bajo honey, madu labuan bajo, natural honey indonesia, komodo honey, madu premium, bajo tourism">
+  <meta name="theme-color" content="#D4A030">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="Bajo Honey — Pure Natural Honey from Labuan Bajo">
+  <meta property="og:description" content="Premium natural honey crafted for those who appreciate purity, quality, and nature.">
+  <meta property="og:image" content="assets/images/hero-web.jpg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://bajohoney.com/">
+
+  <title>Bajo Honey — Pure Natural Honey from Labuan Bajo, Indonesia</title>
+
+  <!-- Preconnect for performance -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
-  
-  <!-- Lucide Icons (lightweight SVG icons) -->
-  <link rel="stylesheet" href="https://unpkg.com/lucide-static@latest/font/lucide.css">
-  
+  <link rel="preconnect" href="https://images.unsplash.com">
+
+  <!-- Google Fonts (display=swap for performance) -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+
   <!-- Main Stylesheet -->
   <link rel="stylesheet" href="css/style.css">
 
@@ -22,14 +33,17 @@
 </head>
 <body>
 
+  <!-- Skip Navigation (Accessibility) -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
   <!-- ===== HEADER ===== -->
   <header class="header" id="header">
     <div class="container">
       <a href="index.html" class="logo">
-        <img src="assets/images/logo-trimmed.png" alt="Bajo Honey" class="logo-img">
+        <img src="assets/images/logo-trimmed.png" alt="Bajo Honey — Pure Raw Honey" class="logo-img" width="150" height="50">
       </a>
-      
-      <nav>
+
+      <nav aria-label="Main Navigation">
         <ul class="nav-links" id="navLinks">
           <li><a href="index.html" class="active">Home</a></li>
           <li><a href="explore.html">Explore Bajo</a></li>
@@ -39,7 +53,7 @@
         </ul>
       </nav>
 
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
         <span></span>
         <span></span>
         <span></span>
@@ -47,227 +61,232 @@
     </div>
   </header>
 
-  <!-- ===== HERO SECTION ===== -->
-  <section class="hero" id="home">
-    <div class="hero-bg" style="background-image: url('assets/images/hero-web.jpg');"></div>
-    <div class="container">
-      <div class="hero-content fade-up">
-        <span class="hero-label">Premium Natural Honey</span>
-        <div class="hero-divider"></div>
-        <h1>Pure Natural Honey for Everyday Wellness</h1>
-        <p>Premium natural honey crafted for those who appreciate purity, quality, and nature.</p>
-        <div class="hero-buttons">
-          <a href="#collection" class="btn btn-primary">Shop Honey</a>
-          <a href="explore.html" class="btn btn-secondary">Explore Labuan Bajo</a>
+  <!-- ===== MAIN CONTENT ===== -->
+  <main id="main-content">
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home" role="img" aria-label="Aerial view of Labuan Bajo bay with turquoise waters">
+      <div class="hero-bg" style="background-image: url('assets/images/hero-web.jpg');"></div>
+      <div class="container">
+        <div class="hero-content fade-up">
+          <span class="hero-label">Premium Natural Honey</span>
+          <div class="hero-divider"></div>
+          <h1>Pure Natural Honey for Everyday Wellness</h1>
+          <p>Premium natural honey crafted for those who appreciate purity, quality, and nature.</p>
+          <div class="hero-buttons">
+            <a href="#collection" class="btn btn-primary">Shop Honey</a>
+            <a href="explore.html" class="btn btn-secondary">Explore Labuan Bajo</a>
+          </div>
         </div>
       </div>
-    </div>
-    
-    <!-- Right Side Info (reference layout style) -->
-    <div class="hero-right-info">
-      <p>Bajo Honey brings you the finest natural honey from the heart of Indonesia, where pristine nature meets artisanal quality. Experience the sweetness of Labuan Bajo in every drop.</p>
-    </div>
-  </section>
 
-  <!-- ===== KEY HIGHLIGHTS BAR ===== -->
-  <section class="highlights-bar">
-    <div class="container">
-      <div class="highlights-grid">
-        <div class="highlight-item fade-up">
-          <div class="highlight-icon">🌿</div>
-          <h4>100% Natural Honey</h4>
-        </div>
-        <div class="highlight-item fade-up">
-          <div class="highlight-icon">✨</div>
-          <h4>Smooth Taste & Rich Aroma</h4>
-        </div>
-        <div class="highlight-item fade-up">
-          <div class="highlight-icon">🫙</div>
-          <h4>Premium Glass Packaging</h4>
-        </div>
-        <div class="highlight-item fade-up">
-          <div class="highlight-icon">📦</div>
-          <h4>Available in 110g & 310g</h4>
+      <!-- Right Side Info (hidden on mobile via CSS) -->
+      <div class="hero-right-info">
+        <p>Bajo Honey brings you the finest natural honey from the heart of Indonesia, where pristine nature meets artisanal quality. Experience the sweetness of Labuan Bajo in every drop.</p>
+      </div>
+    </section>
+
+    <!-- ===== KEY HIGHLIGHTS BAR ===== -->
+    <section class="highlights-bar" id="highlights" aria-label="Key product highlights">
+      <div class="container">
+        <div class="highlights-grid">
+          <div class="highlight-item fade-up">
+            <div class="highlight-icon" aria-hidden="true">🌿</div>
+            <h3>100% Natural Honey</h3>
+          </div>
+          <div class="highlight-item fade-up">
+            <div class="highlight-icon" aria-hidden="true">✨</div>
+            <h3>Smooth Taste & Rich Aroma</h3>
+          </div>
+          <div class="highlight-item fade-up">
+            <div class="highlight-icon" aria-hidden="true">🫙</div>
+            <h3>Premium Glass Packaging</h3>
+          </div>
+          <div class="highlight-item fade-up">
+            <div class="highlight-icon" aria-hidden="true">📦</div>
+            <h3>Available in 110g & 310g</h3>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ===== ABOUT BAJO HONEY ===== -->
-  <section class="section" id="about">
-    <div class="container">
-      <div class="about-grid">
-        <div class="about-image fade-up">
-          <img src="assets/images/pure-honey.jpg" alt="Bajo Honey - Natural Honey">
-          <div class="about-image-accent"></div>
-        </div>
-        <div class="about-content fade-up">
-          <span class="section-label">Our Story</span>
-          <h2>About Bajo Honey</h2>
-          <p>Bajo Honey is a natural honey brand that focuses on delivering high-quality honey with a smooth taste, rich aroma, and premium presentation.</p>
-          <p>Designed for everyday wellness, Bajo Honey offers a natural and simple way to enjoy the goodness of honey as part of a healthy lifestyle. The product is carefully packaged to maintain quality while providing an elegant and practical experience for daily consumption.</p>
-          
-          <div class="core-values">
-            <div class="core-value">
-              <div class="core-value-icon">🌱</div>
-              <h4>Natural Quality</h4>
+    <!-- ===== ABOUT BAJO HONEY ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image fade-up">
+            <img src="assets/images/pure-honey.jpg" alt="Bajo Honey glass jar filled with golden natural honey" width="600" height="500" loading="lazy" decoding="async">
+            <div class="about-image-accent"></div>
+          </div>
+          <div class="about-content fade-up">
+            <span class="section-label">Our Story</span>
+            <h2>About Bajo Honey</h2>
+            <p>Bajo Honey is a natural honey brand that focuses on delivering high-quality honey with a smooth taste, rich aroma, and premium presentation.</p>
+            <p>Designed for everyday wellness, Bajo Honey offers a natural and simple way to enjoy the goodness of honey as part of a healthy lifestyle. The product is carefully packaged to maintain quality while providing an elegant and practical experience for daily consumption.</p>
+
+            <div class="core-values">
+              <div class="core-value">
+                <div class="core-value-icon" aria-hidden="true">🌱</div>
+                <h3 style="font-size: 0.85rem; font-family: var(--font-body); font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">Natural Quality</h3>
+              </div>
+              <div class="core-value">
+                <div class="core-value-icon" aria-hidden="true">💎</div>
+                <h3 style="font-size: 0.85rem; font-family: var(--font-body); font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">Premium Presentation</h3>
+              </div>
+              <div class="core-value">
+                <div class="core-value-icon" aria-hidden="true">💛</div>
+                <h3 style="font-size: 0.85rem; font-family: var(--font-body); font-weight: 700; text-transform: uppercase; letter-spacing: 1px;">Everyday Wellness</h3>
+              </div>
             </div>
-            <div class="core-value">
-              <div class="core-value-icon">💎</div>
-              <h4>Premium Presentation</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== OUR HONEY COLLECTION ===== -->
+    <section class="section section-cream" id="collection">
+      <div class="container">
+        <div class="text-center fade-up">
+          <span class="section-label">Our Products</span>
+          <h2>Our Honey Collection</h2>
+          <hr class="section-divider">
+        </div>
+
+        <div class="collection-grid">
+          <!-- Product 1 -->
+          <article class="product-card fade-up">
+            <div class="product-image">
+              <img src="assets/images/product-1.jpg" alt="Bajo Honey 110g premium glass jar" width="400" height="260" loading="lazy" decoding="async" style="max-height: 260px; object-fit: contain;">
             </div>
-            <div class="core-value">
-              <div class="core-value-icon">💛</div>
-              <h4>Everyday Wellness</h4>
+            <div class="product-info">
+              <h3>Bajo Honey — 110g</h3>
+              <p>A compact and practical size, perfect for personal use or travel.</p>
+              <a href="#" class="btn btn-primary">Shop Now</a>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article class="product-card fade-up">
+            <div class="product-image">
+              <img src="assets/images/product-2.jpg" alt="Bajo Honey 310g premium glass jar" width="400" height="260" loading="lazy" decoding="async" style="max-height: 260px; object-fit: contain;">
+            </div>
+            <div class="product-info">
+              <h3>Bajo Honey — 310g</h3>
+              <p>A larger size ideal for regular consumption at home.</p>
+              <a href="#" class="btn btn-primary">Shop Now</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHY CHOOSE BAJO HONEY ===== -->
+    <section class="section" id="why-choose">
+      <div class="container">
+        <div class="text-center fade-up">
+          <span class="section-label">We Have One Goal</span>
+          <h2>Why Choose Bajo Honey</h2>
+          <hr class="section-divider">
+        </div>
+
+        <div class="why-grid">
+          <div class="why-item fade-up">
+            <div class="why-icon" aria-hidden="true">🌿</div>
+            <h3>Natural Honey</h3>
+            <p>Pure, unprocessed honey sourced from nature's finest. No additives, no preservatives.</p>
+          </div>
+          <div class="why-item fade-up">
+            <div class="why-icon" aria-hidden="true">😋</div>
+            <h3>Smooth & Enjoyable Taste</h3>
+            <p>A rich and smooth taste that makes every spoonful a delightful experience.</p>
+          </div>
+          <div class="why-item fade-up">
+            <div class="why-icon" aria-hidden="true">✨</div>
+            <h3>Elegant Premium Packaging</h3>
+            <p>Beautifully designed glass packaging that reflects the quality within.</p>
+          </div>
+          <div class="why-item fade-up">
+            <div class="why-icon" aria-hidden="true">💪</div>
+            <h3>Daily Wellness Routine</h3>
+            <p>Perfect for incorporating into your daily health and wellness routine.</p>
+          </div>
+          <div class="why-item fade-up">
+            <div class="why-icon" aria-hidden="true">🎁</div>
+            <h3>Thoughtful Gift Option</h3>
+            <p>A unique and thoughtful gift that shows you care about quality and nature.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DISCOVER LABUAN BAJO ===== -->
+    <section class="section section-dark" id="discover">
+      <div class="container">
+        <div class="text-center fade-up">
+          <span class="section-label">Explore the Beauty</span>
+          <h2>Discover Labuan Bajo</h2>
+          <hr class="section-divider">
+          <p style="max-width: 650px; margin: 0 auto 10px; color: var(--gray-light);">Labuan Bajo is one of Indonesia's most breathtaking travel destinations. Located on the western tip of Flores Island, it serves as the gateway to Komodo National Park and offers unforgettable experiences.</p>
+        </div>
+
+        <div class="discover-grid">
+          <div class="discover-card fade-up">
+            <div class="discover-card-bg" style="background-image: url('assets/images/labuan-bajo-1.jpg');" role="img" aria-label="Padar Island panoramic view, Labuan Bajo"></div>
+            <div class="discover-card-content">
+              <h3>Padar Island</h3>
+              <p>Famous for its dramatic hills and panoramic viewpoints</p>
+            </div>
+          </div>
+          <div class="discover-card fade-up">
+            <div class="discover-card-bg" style="background-image: url('assets/images/labuan-bajo-3.jpg');" role="img" aria-label="Komodo dragon in its natural habitat"></div>
+            <div class="discover-card-content">
+              <h3>Komodo National Park</h3>
+              <p>Home to the legendary Komodo dragon</p>
+            </div>
+          </div>
+          <div class="discover-card fade-up">
+            <div class="discover-card-bg" style="background-image: url('assets/images/labuan-bajo-2.jpg');" role="img" aria-label="Wae Rebo traditional cone-shaped village houses"></div>
+            <div class="discover-card-content">
+              <h3>Wae Rebo Village</h3>
+              <p>Traditional cone‑shaped houses in the mountains</p>
+            </div>
+          </div>
+          <div class="discover-card fade-up">
+            <div class="discover-card-bg" style="background-image: url('assets/images/heic-3.jpg');" role="img" aria-label="Colorful coral reef and marine life underwater"></div>
+            <div class="discover-card-content">
+              <h3>World-class Diving</h3>
+              <p>Rich coral reefs and marine life</p>
+            </div>
+          </div>
+          <div class="discover-card fade-up">
+            <div class="discover-card-bg" style="background-image: url('assets/images/labuan-bajo-5.jpg');" role="img" aria-label="Luxury yacht sailing at sunset near Komodo islands"></div>
+            <div class="discover-card-content">
+              <h3>Luxury Yacht Experience</h3>
+              <p>Island hopping and sunset cruises</p>
             </div>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- ===== OUR HONEY COLLECTION ===== -->
-  <section class="section section-cream" id="collection">
-    <div class="container">
-      <div class="text-center fade-up">
-        <span class="section-label">Our Products</span>
-        <h2>Our Honey Collection</h2>
-        <hr class="section-divider">
-      </div>
-      
-      <div class="collection-grid">
-        <!-- Product 1 -->
-        <div class="product-card fade-up">
-          <div class="product-image">
-            <img src="assets/images/product-1.jpg" alt="Bajo Honey 110g" style="max-height: 260px; object-fit: contain;">
-          </div>
-          <div class="product-info">
-            <h3>Bajo Honey — 110g</h3>
-            <p>A compact and practical size, perfect for personal use or travel.</p>
-            <a href="#" class="btn btn-primary">Shop Now</a>
-          </div>
-        </div>
-        
-        <!-- Product 2 -->
-        <div class="product-card fade-up">
-          <div class="product-image">
-            <img src="assets/images/product-2.jpg" alt="Bajo Honey 310g" style="max-height: 260px; object-fit: contain;">
-          </div>
-          <div class="product-info">
-            <h3>Bajo Honey — 310g</h3>
-            <p>A larger size ideal for regular consumption at home.</p>
-            <a href="#" class="btn btn-primary">Shop Now</a>
-          </div>
+        <div class="text-center fade-up" style="margin-top: 50px;">
+          <a href="explore.html" class="btn btn-primary">Explore Labuan Bajo</a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ===== WHY CHOOSE BAJO HONEY ===== -->
-  <section class="section" id="why-choose">
-    <div class="container">
-      <div class="text-center fade-up">
-        <span class="section-label">We Have One Goal</span>
-        <h2>Why Choose Bajo Honey</h2>
-        <hr class="section-divider">
-      </div>
-      
-      <div class="why-grid">
-        <div class="why-item fade-up">
-          <div class="why-icon">🌿</div>
-          <h4>Natural Honey</h4>
-          <p>Pure, unprocessed honey sourced from nature's finest. No additives, no preservatives.</p>
-        </div>
-        <div class="why-item fade-up">
-          <div class="why-icon">😋</div>
-          <h4>Smooth & Enjoyable Taste</h4>
-          <p>A rich and smooth taste that makes every spoonful a delightful experience.</p>
-        </div>
-        <div class="why-item fade-up">
-          <div class="why-icon">✨</div>
-          <h4>Elegant Premium Packaging</h4>
-          <p>Beautifully designed glass packaging that reflects the quality within.</p>
-        </div>
-        <div class="why-item fade-up">
-          <div class="why-icon">💪</div>
-          <h4>Daily Wellness Routine</h4>
-          <p>Perfect for incorporating into your daily health and wellness routine.</p>
-        </div>
-        <div class="why-item fade-up">
-          <div class="why-icon">🎁</div>
-          <h4>Thoughtful Gift Option</h4>
-          <p>A unique and thoughtful gift that shows you care about quality and nature.</p>
+    <!-- ===== FINAL CTA ===== -->
+    <section class="final-cta" id="cta" role="img" aria-label="Beautiful sunset over Labuan Bajo waters">
+      <div class="hero-bg" style="background-image: url('assets/images/heic-5.jpg');"></div>
+      <div class="container">
+        <div class="final-cta-content fade-up">
+          <span class="section-label">Taste the Difference</span>
+          <h2>Experience the Sweetness of Nature</h2>
+          <p>Discover the pure, natural goodness of Bajo Honey — crafted with care from the heart of Indonesia.</p>
+          <a href="#collection" class="btn btn-primary">Shop Bajo Honey</a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ===== DISCOVER LABUAN BAJO ===== -->
-  <section class="section section-dark" id="discover">
-    <div class="container">
-      <div class="text-center fade-up">
-        <span class="section-label">Explore the Beauty</span>
-        <h2>Discover Labuan Bajo</h2>
-        <hr class="section-divider">
-        <p style="max-width: 650px; margin: 0 auto 10px; color: var(--gray-light);">Labuan Bajo is one of Indonesia's most breathtaking travel destinations. Located on the western tip of Flores Island, it serves as the gateway to Komodo National Park and offers unforgettable experiences.</p>
-      </div>
-      
-      <div class="discover-grid">
-        <div class="discover-card fade-up">
-          <div class="discover-card-bg" style="background-image: url('assets/images/labuan-bajo-1.jpg');"></div>
-          <div class="discover-card-content">
-            <h3>Padar Island</h3>
-            <p>Famous for its dramatic hills and panoramic viewpoints</p>
-          </div>
-        </div>
-        <div class="discover-card fade-up">
-          <div class="discover-card-bg" style="background-image: url('assets/images/labuan-bajo-3.jpg');"></div>
-          <div class="discover-card-content">
-            <h3>Komodo National Park</h3>
-            <p>Home to the legendary Komodo dragon</p>
-          </div>
-        </div>
-        <div class="discover-card fade-up">
-          <div class="discover-card-bg" style="background-image: url('assets/images/labuan-bajo-2.jpg');"></div>
-          <div class="discover-card-content">
-            <h3>Wae Rebo Village</h3>
-            <p>Traditional cone‑shaped houses in the mountains</p>
-          </div>
-        </div>
-        <div class="discover-card fade-up">
-          <div class="discover-card-bg" style="background-image: url('assets/images/heic-3.jpg');"></div>
-          <div class="discover-card-content">
-            <h3>World-class Diving</h3>
-            <p>Rich coral reefs and marine life</p>
-          </div>
-        </div>
-        <div class="discover-card fade-up">
-          <div class="discover-card-bg" style="background-image: url('assets/images/labuan-bajo-5.jpg');"></div>
-          <div class="discover-card-content">
-            <h3>Luxury Yacht Experience</h3>
-            <p>Island hopping and sunset cruises</p>
-          </div>
-        </div>
-      </div>
-      
-      <div class="text-center fade-up" style="margin-top: 50px;">
-        <a href="explore.html" class="btn btn-primary">Explore Labuan Bajo</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== FINAL CTA ===== -->
-  <section class="final-cta">
-    <div class="hero-bg" style="background-image: url('assets/images/heic-5.jpg');"></div>
-    <div class="container">
-      <div class="final-cta-content fade-up">
-        <span class="section-label">Taste the Difference</span>
-        <h2>Experience the Sweetness of Nature</h2>
-        <p>Discover the pure, natural goodness of Bajo Honey — crafted with care from the heart of Indonesia.</p>
-        <a href="#collection" class="btn btn-primary">Shop Bajo Honey</a>
-      </div>
-    </div>
-  </section>
+  </main>
 
   <!-- ===== FOOTER ===== -->
   <footer class="footer" id="footer">
@@ -276,25 +295,25 @@
         <!-- Brand Column -->
         <div class="footer-brand">
           <a href="index.html" class="logo">
-            <img src="assets/images/logo-trimmed.png" alt="Bajo Honey" class="logo-img">
+            <img src="assets/images/logo-trimmed.png" alt="Bajo Honey — Pure Raw Honey" class="logo-img" width="150" height="45" loading="lazy" decoding="async">
           </a>
           <p>Premium natural honey from Labuan Bajo, Indonesia. Pure quality for everyday wellness.</p>
           <div class="social-links">
-            <a href="#" class="social-link" aria-label="Facebook">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            <a href="#" class="social-link" aria-label="Follow us on Facebook" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
             </a>
-            <a href="#" class="social-link" aria-label="Instagram">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            <a href="#" class="social-link" aria-label="Follow us on Instagram" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
             </a>
-            <a href="#" class="social-link" aria-label="Twitter">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+            <a href="#" class="social-link" aria-label="Follow us on Twitter" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
             </a>
-            <a href="#" class="social-link" aria-label="YouTube">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+            <a href="#" class="social-link" aria-label="Subscribe on YouTube" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
             </a>
           </div>
         </div>
-        
+
         <!-- Navigation -->
         <div class="footer-col">
           <h4>Navigation</h4>
@@ -305,7 +324,7 @@
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
-        
+
         <!-- Products -->
         <div class="footer-col">
           <h4>Products</h4>
@@ -315,32 +334,32 @@
             <li><a href="#">Shop All</a></li>
           </ul>
         </div>
-        
+
         <!-- Contact Info -->
         <div class="footer-col">
           <h4>Get in Touch</h4>
           <div class="footer-contact-item">
-            <span>📍</span>
+            <span aria-hidden="true">📍</span>
             <span>Labuan Bajo, Flores, NTT, Indonesia</span>
           </div>
           <div class="footer-contact-item">
-            <span>📧</span>
+            <span aria-hidden="true">📧</span>
             <span>hello@bajohoney.com</span>
           </div>
           <div class="footer-contact-item">
-            <span>📱</span>
+            <span aria-hidden="true">📱</span>
             <span>+62 812 3456 7890</span>
           </div>
         </div>
       </div>
-      
+
       <div class="footer-bottom">
         <p>&copy; 2026 Bajo Honey. All rights reserved. Crafted with 🍯 from Labuan Bajo, Indonesia.</p>
       </div>
     </div>
   </footer>
 
-  <!-- JavaScript -->
-  <script src="js/main.js"></script>
+  <!-- JavaScript (deferred) -->
+  <script src="js/main.js" defer></script>
 </body>
 </html>
