@@ -264,9 +264,9 @@ p {
   left: 0;
   width: 100%;
   z-index: 1000;
-  padding: 10px 0;
+  padding: 12px 0;
   transition: var(--transition);
-  height: 80px;
+  height: 90px;
   display: flex;
   align-items: center;
 }
@@ -292,20 +292,18 @@ p {
 }
 
 .logo-img {
-  height: 50px;
+  height: 70px;
   width: auto;
   object-fit: contain;
-  filter: brightness(0) invert(1);
   transition: var(--transition);
 }
 
 .header.scrolled .logo-img {
-  height: 38px;
+  height: 52px;
 }
 
 .footer .logo-img {
-  height: 45px;
-  filter: brightness(0) invert(1);
+  height: 65px;
 }
 
 .logo-icon {
@@ -630,6 +628,46 @@ p {
 
 .about-content p {
   margin-bottom: 20px;
+}
+
+.about-lead {
+  font-size: 1.12rem;
+  line-height: 1.8;
+  color: var(--gray-dark);
+  font-weight: 500;
+}
+
+.about-quote {
+  border-left: 3px solid var(--honey-gold);
+  padding: 16px 24px;
+  margin: 28px 0;
+  background: linear-gradient(135deg, rgba(218, 165, 32, 0.06), rgba(218, 165, 32, 0.02));
+  border-radius: 0 8px 8px 0;
+}
+
+.about-quote p {
+  font-style: italic;
+  color: var(--gray-dark);
+  font-size: 1.02rem;
+  line-height: 1.75;
+  margin-bottom: 0;
+}
+
+.about-message {
+  margin: 24px 0;
+}
+
+.about-subtitle {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 10px;
+}
+
+.about-message p {
+  color: var(--gray-dark);
+  line-height: 1.75;
 }
 
 .core-values {
@@ -1565,11 +1603,11 @@ p {
   }
 
   .logo-img {
-    height: 36px;
+    height: 55px;
   }
 
   .header.scrolled .logo-img {
-    height: 32px;
+    height: 42px;
   }
 
   h1 { font-size: 2.3rem; }
