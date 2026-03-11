@@ -745,6 +745,8 @@ p {
   overflow: hidden;
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
   transition: var(--transition);
+  display: flex;
+  flex-direction: column;
 }
 
 .product-card:hover {
@@ -753,19 +755,19 @@ p {
 }
 
 .product-image {
-  aspect-ratio: 4/3;
+  height: 280px;
   background-color: var(--warm-cream);
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 40px;
+  padding: 30px;
   position: relative;
   overflow: hidden;
 }
 
 .product-image img {
-  max-height: 240px;
-  width: auto;
+  height: 100%;
+  width: 100%;
   object-fit: contain;
   transition: var(--transition);
 }
@@ -798,6 +800,13 @@ p {
 .product-info {
   padding: 30px;
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.product-info .btn {
+  margin-top: auto;
 }
 
 .product-info h3 {
